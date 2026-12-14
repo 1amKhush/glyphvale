@@ -1,0 +1,30 @@
+{
+  "name": "glyphvale",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "vite --open",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --open",
+    "typecheck": "tsc --noEmit",
+    "shot": "node tools/check.mjs shot",
+    "bench": "node tools/check.mjs bench",
+    "soak": "node tools/check.mjs soak",
+    "check": "npm run typecheck && node tools/check.mjs soak 20"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "description": "An ASCII action-adventure: a small 3D valley drawn entirely in glyphs, in the browser.",
+  "engines": {
+    "node": ">=20.19"
+  }
+}
